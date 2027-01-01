@@ -24,6 +24,111 @@
 .cycle-caption{margin-top:15px;color:#c2c9d4;font:italic 12px/1.7 Georgia,serif}
 @media(max-width:760px){.reveal-panels{grid-template-columns:1fr}.reveal-panel{padding:18px}}
 @media(max-width:430px){.cycle-step{grid-template-columns:22px minmax(0,1fr) 18px minmax(0,1fr);gap:5px;padding:10px;font-size:11px}}
+
+/* PINK FAIRYTALE THEME — visual layer only; puzzle logic and progression remain unchanged */
+:root{
+ --bg:#fff4f8;--panel:#fff9fc;--panel2:#fce8f1;--gold:#d66b9a;--gold2:#b94f7e;
+ --cream:#563449;--muted:#987b8d;--line:#e7a9c555;--green:#438b70;--red:#c65379;
+ --shadow:0 22px 65px #a94f7620;
+}
+html{background:#fff4f8}
+body{
+ color:var(--cream);
+ background:
+ radial-gradient(ellipse at 12% 8%,#ffe0ed 0,transparent 32%),
+ radial-gradient(ellipse at 88% 22%,#eee3ff 0,transparent 34%),
+ radial-gradient(ellipse at 50% 100%,#ffe7ef 0,transparent 42%),
+ linear-gradient(135deg,#fff8fb,#fff0f6 52%,#f7f0ff);
+}
+body:before{
+ opacity:.32;
+ background-image:radial-gradient(#d98caf 0.7px,transparent .7px);
+ background-size:17px 17px;
+ mask-image:linear-gradient(#000,transparent 88%);
+}
+body:after{
+ content:"✧  ♡  ✿  ✧  ♡  ✿  ✧  ♡  ✿";
+ position:fixed;right:18px;bottom:12px;z-index:0;pointer-events:none;
+ color:#d987ad55;font:18px Georgia;letter-spacing:12px;
+}
+.top{border-bottom:1px solid #e8b9ce88}
+.brand{color:#c75e8e;text-shadow:0 3px 18px #e9a9c855}
+.top small{color:#a98599}
+.iconbtn,.btn{
+ color:#75465d;border-color:#e6b4ca;background:linear-gradient(145deg,#fffafd,#fcebf3);
+ box-shadow:0 4px 13px #b95c8420;
+}
+.iconbtn:hover,.btn:hover:not(:disabled){border-color:#d56d9c;background:#ffe3ef;box-shadow:0 8px 20px #c66b972b}
+.btn.primary{
+ color:#fff;background:linear-gradient(135deg,#f3a8c7,#ce6f9c 60%,#b95a89);
+ border-color:#e99cbd;box-shadow:0 9px 24px #c85d922f;
+}
+.hero h1{
+ background:linear-gradient(115deg,#c65e91,#e79cba 48%,#a98bd5);
+ color:transparent;background-clip:text;text-shadow:0 12px 40px #d77fa526;
+}
+.hero p,.head p,.ending p{color:#896f80}
+.seal{
+ border-color:#e4a2bf;color:#d16d9b;
+ background:radial-gradient(circle,#fffafd,#fbe5ef);
+ box-shadow:0 0 45px #df8fb52b,inset 0 0 22px #e6a8c522;
+}
+.eyebrow,.progress-label{color:#c65e91}
+.progress{background:#efd6e2}
+.progress span{background:linear-gradient(90deg,#d56c9c,#f2b4ce,#b69bdf)}
+.map{
+ border-color:#e8b5cc;background:linear-gradient(145deg,#fffafdF2,#f9e8f1F2);
+ box-shadow:0 22px 60px #a95a7a1c;
+}
+.category{border-top-color:#e8cbd8}
+.glyphbox{background:#fbe4ee;border-color:#e8b5cc;color:#c85e91}
+.cathead h3,.challenge h2,.head h2,.ending h2{color:#75465d}
+.room{
+ border-color:#edc7d8;
+ background:linear-gradient(145deg,#fffafd,#f7e5ef);
+ color:#654357;box-shadow:0 7px 20px #a9547912;
+}
+.room:before{border-color:#d978a522}
+.room:hover:not(:disabled){border-color:#d77ca4;box-shadow:0 12px 25px #b65a8326}
+.room.done{background:linear-gradient(145deg,#e4f5ec,#d6eee4);border-color:#8fc9aa}
+.room .no,.room .roomglyph{color:#c65e91}
+.room small{color:#9a7d8d}
+.challenge{
+ border-color:#e7b3ca;background:linear-gradient(145deg,#fffafd,#f8e8f1);
+ box-shadow:0 25px 70px #a9577a20;
+}
+.challenge .intro{color:#806a79}
+.story{background:#fff0f6;border-left-color:#d875a1;color:#70475d}
+.option{border-color:#ecc9d9;background:#fff8fb;color:#654357}
+.option:hover{border-color:#d77ca4;background:#ffedf4}
+.option .letter{background:#fbe3ed;color:#c65e91}
+.feedback{color:#438b70}.feedback.bad{color:#c65379}
+.hintarea{border-color:#e8b5cc;background:#fff1f6}
+.hintbox{color:#81536c}
+.input{background:#fffafd;border-color:#dfa6bf;color:#59384c;box-shadow:inset 0 1px 3px #9b587018}
+.input::placeholder{color:#b497a7}
+.memorycell{border-color:#e6a9c7;background:linear-gradient(145deg,#fffafd,#f4dce9);color:#bd5b8b}
+.memorycell.hidden{color:#987b8d;background:#f5e8ef}
+.element-catalog,.symbol-sequence,.symbol-catalog{border-color:#e8b5cc;background:#fff7fa}
+.element-catalog h3,.symbol-catalog h3,.element-symbol,.symbol-entry b{color:#c65e91}
+.element-row{border-bottom-color:#f0d8e3}
+.maze{background:none}
+.tile.wall{background:#c65f91;box-shadow:inset 0 0 0 1px #a84c7b}
+.tile:not(.wall):not(.player):not(.exit){background:#ffe0ed;box-shadow:inset 0 0 0 1px #e7a8c3}
+.tile.player{background:#a88bd4;color:white;box-shadow:0 0 12px #aa8cdb}
+.tile.exit{background:#66b995;box-shadow:0 0 10px #66b995}
+.tile.visited{background:#f2a9c6;box-shadow:inset 0 0 0 1px #dc83aa}
+.letter{border-color:#e6a9c7;background:linear-gradient(145deg,#fffafd,#f8e4ee);color:#70475d}
+.footer{border-top-color:#e8c5d5;color:#a78b9b}
+.toast{background:#d56f9d;color:white;box-shadow:0 8px 28px #a94f7633}
+.reveal-panel{border-color:#e8b5cc;background:linear-gradient(145deg,#fffafd,#f8e8f1);box-shadow:0 18px 45px #a9577a18}
+.reveal-panel h3{color:#75465d}
+.cycle-step{border-color:#eccbd9;background:#fff5f9;color:#70475d}
+.cycle-number,.cycle-arrow{color:#c65e91}
+.cycle-caption,.panel-subtitle{color:#987b8d}
+#saveStatus{color:#9b7c8d}
+@media(max-width:700px){body:after{font-size:14px;letter-spacing:6px;right:8px;bottom:6px}}
+
 </style>
 </head>
 <body><div class="shell">
